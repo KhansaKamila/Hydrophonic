@@ -1,1 +1,1 @@
-# Hydrophonic
+https://console.firebase.google.com/u/0/project/smart-garden-965d9/database/smart-garden-965d9-default-rtdb/data?fb_gclid=CjwKCAjw2rrQBhBuEiwAarLWHbL3K4TA5aZBvDQFoyCbn94h6PUBCqAcUQCDOnAWoLMwFUXRpe2azhoCBFsQAvD_BwE&fb_utm_campaign=Cloud-SS-DR-Firebase-FY26-global-gsem-1713590&fb_utm_content=text-ad&fb_utm_medium=cpc&fb_utm_source=google&fb_utm_term=KW_firebase
